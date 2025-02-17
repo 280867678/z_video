@@ -1,0 +1,36 @@
+name: videodemo
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # 状态管理
+  provider: ^6.1.2
+  path_provider: ^2.1.5
+  # 网络请求
+  dio: ^5.7.0
+  # 视频播放器
+  video_player: ^2.9.2
+  # 屏幕全屏
+  auto_orientation: ^2.3.1
+  # 屏幕亮度
+  screen_brightness: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+  uses-material-design: true
