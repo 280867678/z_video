@@ -14,13 +14,13 @@ class ZsnHeader extends StatelessWidget {
         width: MediaQuery.of(context).size.width,
         padding: fullScreen
             ? EdgeInsets.only(
-                left: 15,
-                right: 15,
+                left: 20,
+                right: 20,
                 // 系统状态栏高度
                 top: 10,
-                bottom: 5,
+                bottom: 10,
               )
-            : EdgeInsets.all(5),
+            : EdgeInsets.all(10),
         // 背景色从上到下渐变
         decoration: BoxDecoration(
           gradient: LinearGradient(
